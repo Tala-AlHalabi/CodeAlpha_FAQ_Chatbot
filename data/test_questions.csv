@@ -1,0 +1,41 @@
+question,intent
+refund?,get_refund
+i want my money back for the broken headphones,get_refund
+never got my refund its been 2 weeks,track_refund
+how do i cancle my purchase,cancel_order
+cancel order please,cancel_order
+Can I swap the size of the shirt I ordered before it ships?,change_order
+i put the wrong house number on my order,change_shipping_address
+where can I save a new delivery address,set_up_shipping_address
+do you ship by express,delivery_options
+how many days until my stuff arrives,delivery_period
+my package hasn't shown up and i want to know where it is,track_order
+I can't log in and I forgot my pass,recover_password
+need to sign up for an account,create_account
+i never got the verification email when i registered,registration_problems
+please delete my profile and all my data,delete_account
+How can I update the phone number linked to my account?,edit_account
+I'd like to go from the basic plan to the premium plan,switch_account
+what cards do you take,check_payment_methods
+can i pay with apple pay,check_payment_methods
+my payment keeps failing at checkout,payment_issue
+you took money from my card twice for one order,payment_issue
+how do I buy something,place_order
+i'd like to leave a review for my last purchase,review
+"This is unacceptable, the item arrived damaged and nobody answers me",complaint
+is there a fee if I cancel,check_cancellation_fee
+what's your return policy,check_refund_policy
+I need the receipt for my order for my accountant,get_invoice
+Can I speak to someone? I'd rather talk to a person,contact_human_agent
+what's your support email,contact_customer_service
+unsubscribe me from your emails,newsletter_subscription
+what's the best pizza place nearby,out_of_scope
+how do I change the oil in my car,out_of_scope
+who is the richest man in the world,out_of_scope
+my laptop won't turn on,out_of_scope
+write me a poem about the sea,out_of_scope
+what's 15 times 12,out_of_scope
+wheres my ordr,track_order
+hi i bought a jacket last week and honestly the zip is stuck and i would like to send it back and get my money back please,get_refund
+change email,edit_account
+pasword reset,recover_password

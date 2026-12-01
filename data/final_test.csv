@@ -1,0 +1,27 @@
+question,intent
+how can i send back the shoes i bought last week,get_refund
+i changed my mind about my purchase and want it stopped,cancel_order
+can i add another item to the order i just placed,change_order
+what's the quickest way to get my parcel,delivery_options
+how long does it usually take for things to be delivered,delivery_period
+it's been ages and my delivery is nowhere to be seen,track_order
+i keep getting an error when i try to create my profile,registration_problems
+reset my login credentials,recover_password
+i'd like a new account for my business,create_account
+how do i correct the spelling of my name on my profile,edit_account
+can you remove me from all promotional emails,newsletter_subscription
+does paypal work on your site,check_payment_methods
+i was billed for something i did not buy,payment_issue
+how many days do i have to return an item,check_refund_policy
+how do i rate a product i received,review
+the courier was rude and my box was crushed,complaint
+is a restocking fee charged when i cancel,check_cancellation_fee
+i would like to talk to a human please,contact_human_agent
+what are your opening hours for support,contact_customer_service
+where do i add my home address for deliveries,set_up_shipping_address
+where can i download the bill for my last order,get_invoice
+my refund still has not shown up in my bank,track_refund
+recomend me a good restaurant in paris,out_of_scope
+how do i bake a chocolate cake,out_of_scope
+what's the best way to learn python,out_of_scope
+my tv screen is flickering what should i do,out_of_scope

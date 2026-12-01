@@ -1,0 +1,27 @@
+question,gold,pred,score,correct
+how can i send back the shoes i bought last week,get_refund,get_refund,0.5579010844230652,True
+i changed my mind about my purchase and want it stopped,cancel_order,cancel_order,0.6955835819244385,True
+can i add another item to the order i just placed,change_order,change_order,0.8338611721992493,True
+what's the quickest way to get my parcel,delivery_options,delivery_period,0.755986213684082,False
+how long does it usually take for things to be delivered,delivery_period,delivery_period,0.8548720479011536,True
+it's been ages and my delivery is nowhere to be seen,track_order,delivery_period,0.7404133677482605,False
+i keep getting an error when i try to create my profile,registration_problems,registration_problems,0.7715892791748047,True
+reset my login credentials,recover_password,recover_password,0.6271927952766418,True
+i'd like a new account for my business,create_account,create_account,0.6902672648429871,True
+how do i correct the spelling of my name on my profile,edit_account,edit_account,0.6771433353424072,True
+can you remove me from all promotional emails,newsletter_subscription,delete_account,0.5801108479499817,False
+does paypal work on your site,check_payment_methods,check_payment_methods,0.5537922978401184,True
+i was billed for something i did not buy,payment_issue,payment_issue,0.683972179889679,True
+how many days do i have to return an item,check_refund_policy,delivery_period,0.6231797337532043,False
+how do i rate a product i received,review,get_refund,0.8710159659385681,False
+the courier was rude and my box was crushed,complaint,change_shipping_address,0.4615109860897064,False
+is a restocking fee charged when i cancel,check_cancellation_fee,check_cancellation_fee,0.7220361828804016,True
+i would like to talk to a human please,contact_human_agent,contact_human_agent,0.7434088587760925,True
+what are your opening hours for support,contact_customer_service,contact_customer_service,0.6929655075073242,True
+where do i add my home address for deliveries,set_up_shipping_address,set_up_shipping_address,0.8332931399345398,True
+where can i download the bill for my last order,get_invoice,get_invoice,0.7876818180084229,True
+my refund still has not shown up in my bank,track_refund,track_refund,0.7652656435966492,True
+recomend me a good restaurant in paris,out_of_scope,out_of_scope,0.4392779767513275,True
+how do i bake a chocolate cake,out_of_scope,out_of_scope,0.2548433542251587,True
+what's the best way to learn python,out_of_scope,out_of_scope,0.2541787922382355,True
+my tv screen is flickering what should i do,out_of_scope,out_of_scope,0.30892103910446167,True
